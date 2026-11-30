@@ -1699,7 +1699,6 @@ class SomfyProtexialElementsCard extends HTMLElement {
   _technicalSubcategory(entity) {
     const attrs = entity.attributes || {};
     const icon = String(attrs.icon || "").toLowerCase();
-    const zone = String(attrs.Zone || "").toUpperCase();
 
     // Order does not matter here; rendering order is defined by
     // TECHNICAL_SUBCATEGORIES.
@@ -1720,10 +1719,9 @@ class SomfyProtexialElementsCard extends HTMLElement {
       return "badge";
     }
 
-    // Central / transmitter equipment. The integration uses alpha-s-box
-    // icons for transmitter-type technical elements, while SYS identifies
-    // system-level equipment.
-    if (icon.includes("alpha-s-box") || zone === "SYS") {
+    // Identify the central / transmitter by its icon, not by the SYS zone:
+    // remote controls and other technical devices can also belong to SYS.
+    if (icon.includes("alpha-s-box")) {
       return "control";
     }
 
