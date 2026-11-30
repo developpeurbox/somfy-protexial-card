@@ -16,7 +16,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
@@ -39,10 +39,21 @@ jobs:
             echo "exists=false" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Préparer les notes (description du commit)
+        if: steps.check.outputs.exists == 'false'
+        run: |
+          # Description étendue du dernier commit (sans la ligne de titre)
+          git log -1 --pretty=format:'%b' > RELEASE_NOTES.md
+          # Si la description est vide, on met un texte par défaut
+          if [ ! -s RELEASE_NOTES.md ]; then
+            echo "Version ${{ steps.version.outputs.version }}" > RELEASE_NOTES.md
+          fi
+
       - name: Créer le tag + la release
         if: steps.check.outputs.exists == 'false'
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ steps.version.outputs.version }}
           name: v${{ steps.version.outputs.version }}
-          generate_release_notes: true
+          body_path: RELEASE_NOTES.md
+          files: somfy-protexial-card.js
