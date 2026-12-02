@@ -152,7 +152,7 @@ Grâce à la **détection automatique**, cette configuration peut suffire dans l
 type: custom:somfy-protexial-card
 alarm_entity: alarm_control_panel.alarme
 title: "Somfy Protexial — Contrôle"
-
+show_version: false
 auto_detect: true
 
 show_faults: true
@@ -212,6 +212,7 @@ device_id: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 only_problems: false
 show_entity_id: false
 compact: false
+show_version: false
 ```
 
 Le `device_id` peut être sélectionné directement dans l'éditeur graphique.
