@@ -10,7 +10,7 @@
    Somfy Protexial / Protexiom Card
    ======================================================== */
 
-const CARD_VERSION = "v2.2.2";
+const CARD_VERSION = "v2.2.3";
 
 // Escapes entity data and config strings before they are interpolated into
 // innerHTML templates (text nodes and quoted attribute values).
@@ -56,7 +56,7 @@ const TRANSLATIONS = {
     resetBatteryEntity: "Bouton de réinitialisation des piles", resetAlarmEntity: "Bouton de réinitialisation de l’alarme",
     resetLinkEntity: "Bouton de réinitialisation de la liaison radio", automaticDetection: "Détection automatique des entités",
     showFaults: "Afficher les défauts", showLastSync: "Afficher la dernière synchronisation",
-    showRefresh: "Afficher le bouton d’actualisation", compactMode: "Mode compact", lastSyncEntity: "Entité dernière synchronisation",
+    showRefresh: "Afficher le bouton d’actualisation", compactMode: "Mode compact", showVersion: "Afficher la version", lastSyncEntity: "Entité dernière synchronisation",
     refreshEntity: "Bouton d’actualisation", faultsTitle: "Défauts", noFaults: "Aucun défaut détecté",
     lastSync: "Dernière synchronisation", refresh: "Actualiser", refreshing: "Actualisation…", connected: "Centrale connectée",
     disconnected: "Centrale indisponible", codeTitle: "Code / PIN", codePlaceholder: "Saisir le code", cancel: "Annuler",
@@ -74,7 +74,7 @@ const TRANSLATIONS = {
     lessThanMinute: "for less than a minute", sinceMinutes: "for {n} min", sinceHours: "for {n}",
     resetBatteryEntity: "Battery reset button", resetAlarmEntity: "Alarm reset button", resetLinkEntity: "Radio-link reset button",
     automaticDetection: "Automatic entity detection", showFaults: "Show faults",
-    showLastSync: "Show last synchronization", showRefresh: "Show refresh button", compactMode: "Compact mode",
+    showLastSync: "Show last synchronization", showRefresh: "Show refresh button", compactMode: "Compact mode", showVersion: "Show version",
     lastSyncEntity: "Last synchronization entity", refreshEntity: "Refresh button", faultsTitle: "Faults",
     noFaults: "No fault detected", lastSync: "Last synchronization", refresh: "Refresh", refreshing: "Refreshing…",
     connected: "Control panel connected", disconnected: "Control panel unavailable", codeTitle: "Code / PIN",
@@ -90,7 +90,7 @@ const TRANSLATIONS = {
     defaultTitle:"Somfy Protexial — Steuerung", unavailable:"Nicht verfügbar", unknown:"Unbekannt",
     lessThanMinute:"seit weniger als einer Minute", sinceMinutes:"seit {n} Min.", sinceHours:"seit {n}",
     automaticDetection:"Automatische Entitätserkennung", showFaults:"Fehler anzeigen",
-    showLastSync:"Letzte Synchronisierung anzeigen", showRefresh:"Aktualisierungsschaltfläche anzeigen", compactMode:"Kompaktmodus",
+    showLastSync:"Letzte Synchronisierung anzeigen", showRefresh:"Aktualisierungsschaltfläche anzeigen", compactMode:"Kompaktmodus", showVersion: "Version anzeigen",
     lastSyncEntity:"Entität letzte Synchronisierung", refreshEntity:"Aktualisierungsschaltfläche", faultsTitle:"Fehler",
     noFaults:"Keine Fehler erkannt", lastSync:"Letzte Synchronisierung", refresh:"Aktualisieren", refreshing:"Aktualisierung…",
     connected:"Zentrale verbunden", disconnected:"Zentrale nicht verfügbar", codeTitle:"Code / PIN", codePlaceholder:"Code eingeben",
@@ -107,7 +107,7 @@ const TRANSLATIONS = {
     defaultTitle:"Somfy Protexial — Control", unavailable:"No disponible", unknown:"Desconocido",
     lessThanMinute:"desde hace menos de un minuto", sinceMinutes:"desde hace {n} min", sinceHours:"desde hace {n}",
     automaticDetection:"Detección automática de entidades", showFaults:"Mostrar fallos",
-    showLastSync:"Mostrar última sincronización", showRefresh:"Mostrar botón de actualización", compactMode:"Modo compacto",
+    showLastSync:"Mostrar última sincronización", showRefresh:"Mostrar botón de actualización", compactMode:"Modo compacto", showVersion: "Mostrar versión",
     lastSyncEntity:"Entidad de última sincronización", refreshEntity:"Botón de actualización", faultsTitle:"Fallos",
     noFaults:"No se detectaron fallos", lastSync:"Última sincronización", refresh:"Actualizar", refreshing:"Actualizando…",
     connected:"Central conectada", disconnected:"Central no disponible", codeTitle:"Código / PIN", codePlaceholder:"Introducir código",
@@ -123,7 +123,7 @@ const TRANSLATIONS = {
     defaultTitle:"Somfy Protexial — Controllo", unavailable:"Non disponibile", unknown:"Sconosciuto",
     lessThanMinute:"da meno di un minuto", sinceMinutes:"da {n} min", sinceHours:"da {n}",
     automaticDetection:"Rilevamento automatico entità", showFaults:"Mostra anomalie",
-    showLastSync:"Mostra ultima sincronizzazione", showRefresh:"Mostra pulsante aggiorna", compactMode:"Modalità compatta",
+    showLastSync:"Mostra ultima sincronizzazione", showRefresh:"Mostra pulsante aggiorna", compactMode:"Modalità compatta", showVersion: "Mostra versione",
     lastSyncEntity:"Entità ultima sincronizzazione", refreshEntity:"Pulsante aggiorna", faultsTitle:"Anomalie",
     noFaults:"Nessuna anomalia rilevata", lastSync:"Ultima sincronizzazione", refresh:"Aggiorna", refreshing:"Aggiornamento…",
     connected:"Centrale connessa", disconnected:"Centrale non disponibile", codeTitle:"Codice / PIN", codePlaceholder:"Inserisci codice",
@@ -139,7 +139,7 @@ const TRANSLATIONS = {
     defaultTitle:"Somfy Protexial — Bediening", unavailable:"Niet beschikbaar", unknown:"Onbekend",
     lessThanMinute:"sinds minder dan een minuut", sinceMinutes:"sinds {n} min", sinceHours:"sinds {n}",
     automaticDetection:"Automatische entiteitsdetectie", showFaults:"Storingen tonen",
-    showLastSync:"Laatste synchronisatie tonen", showRefresh:"Vernieuwknop tonen", compactMode:"Compacte modus",
+    showLastSync:"Laatste synchronisatie tonen", showRefresh:"Vernieuwknop tonen", compactMode:"Compacte modus", showVersion: "Versie tonen",
     lastSyncEntity:"Entiteit laatste synchronisatie", refreshEntity:"Vernieuwknop", faultsTitle:"Storingen",
     noFaults:"Geen storing gedetecteerd", lastSync:"Laatste synchronisatie", refresh:"Vernieuwen", refreshing:"Vernieuwen…",
     connected:"Centrale verbonden", disconnected:"Centrale niet beschikbaar", codeTitle:"Code / PIN", codePlaceholder:"Voer code in",
@@ -155,7 +155,7 @@ const TRANSLATIONS = {
     defaultTitle:"Somfy Protexial — Controlo", unavailable:"Indisponível", unknown:"Desconhecido",
     lessThanMinute:"há menos de um minuto", sinceMinutes:"há {n} min", sinceHours:"há {n}",
     automaticDetection:"Deteção automática de entidades", showFaults:"Mostrar falhas",
-    showLastSync:"Mostrar última sincronização", showRefresh:"Mostrar botão de atualização", compactMode:"Modo compacto",
+    showLastSync:"Mostrar última sincronização", showRefresh:"Mostrar botão de atualização", compactMode:"Modo compacto", showVersion: "Mostrar versão",
     lastSyncEntity:"Entidade da última sincronização", refreshEntity:"Botão de atualização", faultsTitle:"Falhas",
     noFaults:"Nenhuma falha detetada", lastSync:"Última sincronização", refresh:"Atualizar", refreshing:"A atualizar…",
     connected:"Central ligada", disconnected:"Central indisponível", codeTitle:"Código / PIN", codePlaceholder:"Introduzir código",
@@ -285,6 +285,7 @@ class SomfyProtexialCardEditor extends HTMLElement {
         ["show_last_sync", "showLastSync", cfg.show_last_sync !== false],
         ["show_refresh", "showRefresh", cfg.show_refresh !== false],
         ["compact", "compactMode", cfg.compact === true],
+        ["show_version", "showVersion", cfg.show_version !== false],
       ];
       const checks = this.shadowRoot.getElementById("display_checks");
       checkDefs.forEach(([key, text, checked]) => {
@@ -394,7 +395,7 @@ class SomfyProtexialCard extends HTMLElement {
       alarm_entity: "alarm_control_panel.alarme",
       sensors: SENSORS_DEF.map(sensor => sensor.key),
       labels: {}, entities: {}, title: "",
-      auto_detect: true, show_faults: true, show_last_sync: true, show_refresh: true, compact: false,
+      auto_detect: true, show_faults: true, show_last_sync: true, show_refresh: true, compact: false, show_version: true,
     };
   }
 
@@ -414,6 +415,7 @@ class SomfyProtexialCard extends HTMLElement {
       show_last_sync: config.show_last_sync !== false,
       show_refresh: config.show_refresh !== false,
       compact: config.compact === true,
+      show_version: config.show_version !== false,
       last_sync_entity: config.last_sync_entity || "",
       refresh_entity: config.refresh_entity || "",
       ...Object.fromEntries(RESET_DEF.map(reset => [reset.configKey, config[reset.configKey] || ""])),
@@ -839,10 +841,11 @@ class SomfyProtexialCard extends HTMLElement {
           <div class="reset-grid">${resets.map(reset => `<button class="btn reset-btn" data-reset-key="${reset.key}" data-entity-id="${escapeHtml(reset.entityId)}"><ha-icon icon="${reset.icon}"></ha-icon><span>${tr(this._hass, reset.text)}</span></button>`).join("")}</div>
         </div>` : ""}
 
+        ${this.config.show_version ? `
         <div class="footer">
           <span></span>
           <span class="version">Somfy Protexial Card ${CARD_VERSION}</span>
-        </div>
+        </div>` : ""}
       </ha-card>
 
       <div class="modal-backdrop" id="modal">
@@ -1189,7 +1192,7 @@ if (!window.customCards.some(card => card.type === "somfy-protexial-card")) {
    Somfy Protexial / Protexiom Card - Elements
    ======================================================== */
 
-const ELEMENTS_CARD_VERSION = "v2.1.10";
+const ELEMENTS_CARD_VERSION = "v2.2.3";
 
 const ELEMENTS_TRANSLATIONS = {
   fr: {
@@ -1200,7 +1203,7 @@ const ELEMENTS_TRANSLATIONS = {
     pauseTitle:"Mettre l’élément en pause", reactivateTitle:"Réactiver l’élément", loading:"Chargement des éléments…",
     noDevice:"Sélectionne l’appareil Somfy dans l’éditeur.", noElements:"Aucun élément Somfy avec attributs de diagnostic n’a été trouvé.",
     device:"Appareil Somfy", title:"Titre", onlyProblems:"Afficher uniquement les équipements en défaut",
-    showEntityId:"Afficher les entity_id", compact:"Mode compact"
+    showEntityId:"Afficher les entity_id", compact:"Mode compact", showVersion:"Afficher la version"
   },
   en: {
     battery:"Battery", link:"Link", house:"Fault", tamper:"Tamper", door:"Opening", state:"State", zone:"Zone",
@@ -1209,7 +1212,7 @@ const ELEMENTS_TRANSLATIONS = {
     allOk:"Everything OK", fault:"Fault detected", unavailable:"Unavailable", unknown:"Unknown", pause:"Pause", reactivate:"Reactivate",
     pauseTitle:"Pause equipment", reactivateTitle:"Reactivate equipment", loading:"Loading equipment…",
     noDevice:"Select the Somfy device in the editor.", noElements:"No Somfy equipment with diagnostic attributes was found.",
-    device:"Somfy device", title:"Title", onlyProblems:"Show only equipment with faults", showEntityId:"Show entity IDs", compact:"Compact mode"
+    device:"Somfy device", title:"Title", onlyProblems:"Show only equipment with faults", showEntityId:"Show entity IDs", compact:"Compact mode", showVersion:"Show version"
   },
   de: {
     battery:"Batterie", link:"Verbindung", house:"Fehler", tamper:"Sabotage", door:"Öffnung", state:"Status", zone:"Zone",
@@ -1218,7 +1221,7 @@ const ELEMENTS_TRANSLATIONS = {
     allOk:"Alles OK", fault:"Fehler erkannt", unavailable:"Nicht verfügbar", unknown:"Unbekannt", pause:"Pausieren", reactivate:"Reaktivieren",
     pauseTitle:"Element pausieren", reactivateTitle:"Element reaktivieren", loading:"Elemente werden geladen…",
     noDevice:"Somfy-Gerät im Editor auswählen.", noElements:"Keine Somfy-Elemente mit Diagnoseattributen gefunden.",
-    device:"Somfy-Gerät", title:"Titel", onlyProblems:"Nur fehlerhafte Geräte anzeigen", showEntityId:"Entity-IDs anzeigen", compact:"Kompaktmodus"
+    device:"Somfy-Gerät", title:"Titel", onlyProblems:"Nur fehlerhafte Geräte anzeigen", showEntityId:"Entity-IDs anzeigen", compact:"Kompaktmodus", showVersion:"Version anzeigen"
   },
   es: {
     battery:"Batería", link:"Enlace", house:"Fallo", tamper:"Sabotaje", door:"Apertura", state:"Estado", zone:"Zona",
@@ -1227,7 +1230,7 @@ const ELEMENTS_TRANSLATIONS = {
     allOk:"Todo OK", fault:"Fallo detectado", unavailable:"No disponible", unknown:"Desconocido", pause:"Pausar", reactivate:"Reactivar",
     pauseTitle:"Pausar elemento", reactivateTitle:"Reactivar elemento", loading:"Cargando elementos…",
     noDevice:"Selecciona el dispositivo Somfy en el editor.", noElements:"No se encontraron elementos Somfy con atributos de diagnóstico.",
-    device:"Dispositivo Somfy", title:"Título", onlyProblems:"Mostrar solo equipos con fallos", showEntityId:"Mostrar entity_id", compact:"Modo compacto"
+    device:"Dispositivo Somfy", title:"Título", onlyProblems:"Mostrar solo equipos con fallos", showEntityId:"Mostrar entity_id", compact:"Modo compacto", showVersion:"Mostrar versión"
   },
   it: {
     battery:"Batteria", link:"Collegamento", house:"Anomalia", tamper:"Manomissione", door:"Apertura", state:"Stato", zone:"Zona",
@@ -1236,7 +1239,7 @@ const ELEMENTS_TRANSLATIONS = {
     allOk:"Tutto OK", fault:"Anomalia rilevata", unavailable:"Non disponibile", unknown:"Sconosciuto", pause:"Pausa", reactivate:"Riattiva",
     pauseTitle:"Metti in pausa l’elemento", reactivateTitle:"Riattiva l’elemento", loading:"Caricamento elementi…",
     noDevice:"Seleziona il dispositivo Somfy nell’editor.", noElements:"Nessun elemento Somfy con attributi diagnostici trovato.",
-    device:"Dispositivo Somfy", title:"Titolo", onlyProblems:"Mostra solo dispositivi con anomalie", showEntityId:"Mostra entity_id", compact:"Modalità compatta"
+    device:"Dispositivo Somfy", title:"Titolo", onlyProblems:"Mostra solo dispositivi con anomalie", showEntityId:"Mostra entity_id", compact:"Modalità compatta", showVersion:"Mostra versione"
   },
   nl: {
     battery:"Batterij", link:"Verbinding", house:"Storing", tamper:"Sabotage", door:"Opening", state:"Status", zone:"Zone",
@@ -1245,7 +1248,7 @@ const ELEMENTS_TRANSLATIONS = {
     allOk:"Alles OK", fault:"Fout gedetecteerd", unavailable:"Niet beschikbaar", unknown:"Onbekend", pause:"Pauze", reactivate:"Heractiveren",
     pauseTitle:"Element pauzeren", reactivateTitle:"Element heractiveren", loading:"Elementen laden…",
     noDevice:"Selecteer het Somfy-apparaat in de editor.", noElements:"Geen Somfy-elementen met diagnostische attributen gevonden.",
-    device:"Somfy-apparaat", title:"Titel", onlyProblems:"Alleen apparaten met fouten tonen", showEntityId:"Entity-ID’s tonen", compact:"Compacte modus"
+    device:"Somfy-apparaat", title:"Titel", onlyProblems:"Alleen apparaten met fouten tonen", showEntityId:"Entity-ID’s tonen", compact:"Compacte modus", showVersion:"Versie tonen"
   },
   pt: {
     battery:"Bateria", link:"Ligação", house:"Falha", tamper:"Violação", door:"Abertura", state:"Estado", zone:"Zona",
@@ -1254,7 +1257,7 @@ const ELEMENTS_TRANSLATIONS = {
     allOk:"Tudo OK", fault:"Falha detetada", unavailable:"Indisponível", unknown:"Desconhecido", pause:"Pausa", reactivate:"Reativar",
     pauseTitle:"Colocar elemento em pausa", reactivateTitle:"Reativar elemento", loading:"A carregar elementos…",
     noDevice:"Selecione o dispositivo Somfy no editor.", noElements:"Nenhum elemento Somfy com atributos de diagnóstico foi encontrado.",
-    device:"Dispositivo Somfy", title:"Título", onlyProblems:"Mostrar apenas equipamentos com falhas", showEntityId:"Mostrar entity_id", compact:"Modo compacto"
+    device:"Dispositivo Somfy", title:"Título", onlyProblems:"Mostrar apenas equipamentos com falhas", showEntityId:"Mostrar entity_id", compact:"Modo compacto", showVersion:"Mostrar versão"
   }
 };
 
@@ -1374,6 +1377,7 @@ class SomfyProtexialElementsCardEditor extends HTMLElement {
       only_problems: config.only_problems === true,
       show_entity_id: config.show_entity_id === true,
       compact: config.compact === true,
+      show_version: config.show_version !== false,
     };
   }
 
@@ -1409,6 +1413,7 @@ class SomfyProtexialElementsCardEditor extends HTMLElement {
       { name: "only_problems", selector: { boolean: {} } },
       { name: "show_entity_id", selector: { boolean: {} } },
       { name: "compact", selector: { boolean: {} } },
+      { name: "show_version", selector: { boolean: {} } },
     ];
 
     form.data = this._formData();
@@ -1420,6 +1425,7 @@ class SomfyProtexialElementsCardEditor extends HTMLElement {
         only_problems: et(this._hass, "onlyProblems"),
         show_entity_id: et(this._hass, "showEntityId"),
         compact: et(this._hass, "compact"),
+        show_version: et(this._hass, "showVersion"),
       };
 
       return labels[field.name] || field.name;
@@ -1474,6 +1480,7 @@ class SomfyProtexialElementsCard extends HTMLElement {
       only_problems: false,
       show_entity_id: false,
       compact: false,
+      show_version: true,
     };
   }
 
@@ -1497,6 +1504,7 @@ class SomfyProtexialElementsCard extends HTMLElement {
       only_problems: nextOnlyProblems,
       show_entity_id: config.show_entity_id === true,
       compact: config.compact === true,
+      show_version: config.show_version !== false,
     };
 
     // Restore the UI state when this card is first loaded or when the selected
@@ -2073,6 +2081,7 @@ class SomfyProtexialElementsCard extends HTMLElement {
           <div class="summary ${problem ? "problem" : "ok"}">
             ${this._stateLabel(entity)}
           </div>
+          ${memoryButtons?.open || memoryButtons?.close ? `<div class="memory-buttons">` : ""}
           ${memoryButtons?.open ? `
             <button type="button" class="pause-button active"
               data-memory-button="${escapeHtml(memoryButtons.open.entity_id)}"
@@ -2087,6 +2096,7 @@ class SomfyProtexialElementsCard extends HTMLElement {
               <ha-icon icon="mdi:lock-outline"></ha-icon>
               <span>Fermeture mémoire</span>
             </button>` : ""}
+          ${memoryButtons?.open || memoryButtons?.close ? `</div>` : ""}
           ${pauseSwitch ? `
             <button
               type="button"
@@ -2386,6 +2396,13 @@ class SomfyProtexialElementsCard extends HTMLElement {
           cursor:pointer;
           flex-shrink:0;
         }
+        .memory-buttons {
+          display:flex;
+          flex-wrap:nowrap;
+          align-items:center;
+          gap:8px;
+          flex-shrink:0;
+        }
         .pause-button ha-icon {
           --mdc-icon-size:16px;
         }
@@ -2411,6 +2428,8 @@ class SomfyProtexialElementsCard extends HTMLElement {
           .attrs { grid-template-columns:repeat(2,minmax(0,1fr)); }
           .head { flex-wrap:wrap; }
           .pause-button { margin-left:36px; }
+          .memory-buttons { margin-left:36px; flex-shrink:1; min-width:0; }
+          .memory-buttons .pause-button { margin-left:0; flex-shrink:1; min-width:0; white-space:nowrap; }
         }
       </style>
       <ha-card>
@@ -2457,7 +2476,9 @@ class SomfyProtexialElementsCard extends HTMLElement {
           </div>
         `}
 
-        <div class="footer">Somfy Protexial Elements Card ${ELEMENTS_CARD_VERSION}</div>
+        ${this.config.show_version
+          ? `<div class="footer">Somfy Protexial Elements Card ${ELEMENTS_CARD_VERSION}</div>`
+          : ""}
       </ha-card>
     `;
 
